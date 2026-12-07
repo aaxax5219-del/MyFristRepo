@@ -19,3 +19,4 @@ To learn how to:
 This is a new change
 Lab 9: Learning Git Push and Pull.
 Updated from GitHub.
+Lab 9: Git practice
